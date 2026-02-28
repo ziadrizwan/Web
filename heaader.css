@@ -1,0 +1,84 @@
+ .header
+    {
+        display: flex;
+        background-color: antiquewhite;
+        border-radius: 1rem;
+        box-shadow: 0px 4px 8px rgba(0,0,0,0.2) ;
+    }
+     .activeTab
+    { 
+    text-decoration: overline;
+    }
+ .navLogo
+    {
+     float: left;
+     padding: 2rem;
+    }
+
+    .navBar
+    {
+        opacity:90%;
+        max-width: 70%; 
+        margin-top: auto; 
+        margin-bottom: auto; 
+        margin-left: auto; 
+        margin-right: auto; 
+        display: flex; 
+        flex:3; 
+        border-radius: 50px; 
+        padding-top:0px; 
+        padding-bottom: 0px; 
+        color:#ffffff; 
+        background-color:#7600bc; 
+        overflow: hidden; 
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+        font-weight: normal;
+    }
+    
+    .navMenu
+    {
+        list-style-type: none;
+        text-align: center; 
+        display:block;
+        padding-top: 1rem;
+        margin-top: 1%; 
+        margin-bottom: 3%; 
+        margin-left: auto; 
+        margin-right: auto;
+    }
+    
+    .navMItems
+    {
+        float: left;
+        padding-right: 80px;
+    }
+    .navLink
+    {
+        text-decoration: none; 
+        color: #ffffff;
+    }
+    .navLink:hover
+    {
+        text-decoration: none;
+        color: antiquewhite;
+    }
+
+    .login
+    {
+        display: flex;
+        text-align: center;
+        color: #7600bc;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: bold;
+        padding: 1.5rem;
+        padding-top: 2rem;
+    }
+
+    .loginOptions
+    {
+        float: left;
+        list-style-type:none;
+        text-decoration: none;
+        color: #7600bc;
+        padding-right:0.5rem ;
+    }

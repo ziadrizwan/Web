@@ -1,0 +1,108 @@
+
+    .headerHome
+    {
+        display: flex;
+        border-radius: 1rem;
+        position: fixed;
+        width: 98.7%;
+        margin: 0%;
+
+    }
+    
+    .activeTab
+    { 
+    /* font-weight: bold; */
+    text-decoration: overline;
+    }
+
+    .bodyContent
+    {
+        padding-top: 10%;
+
+    }
+    .heroText
+    {
+        text-align: center;
+        color: #7600bc; 
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+    .headline
+    {
+        text-align:center;
+        color: #1d1d1d; 
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-weight: bolder;
+    }
+    .heroImage
+    {
+        width:fit-content ;
+        display: block; 
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .bodyText
+    {
+        padding:2rem;
+        text-align: justify; 
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+
+    .buttonBox
+    {
+        max-width:10%;
+        padding-top:5px; 
+        padding-bottom: 5px; 
+        text-align: center; 
+        display: flex; 
+        background-color: #7600bc;  
+        border-radius: 80px; 
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .buttonText
+    {
+        text-decoration: none; 
+        color: #ffffff; 
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+        display: block;
+    }
+    .container
+    {
+        background-color:beige;
+        width: 97vw;
+        height: 5rem;
+        margin: auto;
+        border: 3px solid #1d1d1d;
+    }
+    .box
+    {
+        background-color: #7600bc;
+        width: 9rem;
+        height:3rem;
+        border: 3px solid #1d1d1d;
+        position: relative;
+        border-radius: 1rem;
+       margin: 1rem;
+       animation: move 5s linear infinite alternate;
+       overflow: hidden;
+    }
+    @keyframes move{
+        from
+        { 
+            top: 0;
+            left: 0;
+        }
+        to
+        {
+          top: 0;
+          left: 1230px;
+        }
+        
+    }
+    .footer
+    {
+       
+        width: 100%;
+        height: 17rem;
+    }
